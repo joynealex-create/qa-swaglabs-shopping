@@ -1,0 +1,75 @@
+# Casos de Teste — SwagLabs Shopping
+
+## Informações gerais
+
+- **Projeto:** SwagLabs Shopping
+- **Área:** Quality Assurance (QA)
+- **Tipo:** Testes manuais funcionais
+- **Ferramenta de gerenciamento:** Jira
+- **Ambiente:** SauceDemo
+
+## CT-01 — Login com credenciais válidas
+
+- **Tipo:** Positivo
+- **Resultado esperado:** Acessar a página de produtos.
+- **Resultado obtido:** Login realizado e página Products exibida.
+- **Status:** Aprovado.
+
+## CT-02 — Login com senha inválida
+
+- **Tipo:** Negativo
+- **Resultado esperado:** Impedir acesso e apresentar mensagem de erro.
+- **Resultado obtido:** Sistema apresentou mensagem de erro e impediu o acesso.
+- **Status:** Aprovado.
+
+## CT-03 — Login com campos vazios
+
+- **Tipo:** Negativo
+- **Resultado esperado:** Impedir acesso e informar que Username é obrigatório.
+- **Resultado obtido:** Epic sadface: Username is required.
+- **Status:** Aprovado.
+
+## CT-04 — Visualizar catálogo de produtos
+
+- **Tipo:** Positivo
+- **Resultado esperado:** Exibir catálogo com nomes, imagens, preços e opções de compra.
+- **Resultado obtido:** Catálogo exibido corretamente.
+- **Status:** Aprovado.
+
+## CT-05 — Adicionar produto ao carrinho
+
+- **Tipo:** Positivo
+- **Produto:** Sauce Labs Backpack
+- **Resultado esperado:** Adicionar produto ao carrinho e atualizar o indicador para 1.
+- **Resultado obtido:** Produto adicionado e indicador atualizado corretamente.
+- **Status:** Aprovado.
+
+## CT-06 — Remover produto do carrinho
+
+- **Tipo:** Positivo
+- **Resultado esperado:** Remover produto e deixar o carrinho vazio.
+- **Resultado obtido:** Produto removido corretamente.
+- **Status:** Aprovado.
+
+## CT-07 — Finalizar compra
+
+- **Tipo:** Positivo
+- **Resultado esperado:** Concluir pedido e apresentar mensagem de confirmação.
+- **Resultado obtido:** Compra concluída com sucesso.
+- **Status:** Aprovado.
+
+## CT-08 — Checkout incompleto
+
+- **Tipo:** Negativo
+- **Resultado esperado:** Impedir continuidade e solicitar preenchimento dos campos obrigatórios.
+- **Resultado obtido:** Sistema apresentou mensagem solicitando o preenchimento.
+- **Status:** Aprovado.
+
+---
+
+## Resumo
+
+- Casos executados: 8
+- Aprovados: 8
+- Reprovados: 0
+- Taxa de aprovação: 100%
