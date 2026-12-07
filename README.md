@@ -44,6 +44,11 @@ qa-swaglabs-shopping/
     ├── Relatorio_QA_SwagLabs_Shopping.pdf
     └── casos-de-teste.md
 ```
+## 📄 Documentação
+
+- [Relatório de execução (PDF)](docs/Relatorio_QA_SwagLabs_Shopping.pdf)
+- [Casos de teste](docs/casos-de-teste.md)
+- [Documentação da pasta](docs/README.md)
 
 ## 📚 Conhecimentos praticados
 
