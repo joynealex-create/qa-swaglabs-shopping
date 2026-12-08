@@ -59,6 +59,21 @@ qa-swaglabs-shopping/
 - Gerenciamento de tarefas com Jira.
 - Versionamento de documentação com GitHub.
 
+  ## 📸 Evidências dos Testes
+
+As capturas de tela abaixo documentam a execução dos testes funcionais realizados no projeto SwagLabs Shopping.
+
+As evidências incluem:
+
+- Registro e conclusão dos casos de teste no Jira.
+- Validação de login com credenciais inválidas.
+- Testes com campos de login vazios.
+- Visualização do catálogo de produtos.
+- Operações de adicionar e remover produtos do carrinho.
+- Etapas do processo de checkout.
+
+Todas as capturas estão disponíveis na pasta [`evidencias/`](evidencias/).
+
 ## 👨‍💻 Autor
 
 **Joyne Alex**
